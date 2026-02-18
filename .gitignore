@@ -1,0 +1,11 @@
+src/*.ali
+src/*.o
+src/01_hello
+src/02_types
+src/03_contracts
+src/04_arrays
+src/05_records
+src/06_generics
+src/07_tasking
+src/08_ada2022
+obj/
